@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launch animation: the stars. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#B5E3FD" android:pathData="M76,28h2.02v2.02h-2.02zM28,36h2.02v2.02h-2.02zM82,48h2.02v2.02h-2.02zM24,68h2.02v2.02h-2.02z"/>
+</vector>

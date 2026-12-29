@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launch animation: the padlock's body. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FF9C9C" android:pathData="M52,62h20.02v2.02h-20.02zM52,64h2.02v4.02h-2.02z"/>
+    <path android:fillColor="#E5484D" android:pathData="M72,62h2.02v2.02h-2.02zM54,64h20.02v2.02h-20.02zM54,66h8.02v2.02h-8.02zM66,66h8.02v8.02h-8.02zM52,68h10.02v6.02h-10.02zM52,74h22.02v2.02h-22.02z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M62,66h4.02v8.02h-4.02z"/>
+    <path android:fillColor="#A3262B" android:pathData="M74,62h2.02v14.02h-2.02zM52,76h24.02v2.02h-24.02z"/>
+    <path android:fillColor="#1B1B1F" android:pathData="M52,60h24.02v2.02h-24.02zM50,62h2.02v16.02h-2.02zM76,62h2.02v16.02h-2.02zM52,78h24.02v2.02h-24.02z"/>
+</vector>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget copy of the pixel icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <path android:fillColor="#1C6EA4" android:pathData="M9,1h1.02v2.02h-1.02z"/>
+    <path android:fillColor="#EA8C2E" android:pathData="M13,3h1.02v1.02h-1.02zM2,13h8.02v1.02h-8.02z"/>
+    <path android:fillColor="#2FA4D6" android:pathData="M6,1h1.02v1.02h-1.02zM8,1h1.02v1.02h-1.02zM6,2h3.02v1.02h-3.02z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M11,12h2.02v1.02h-2.02zM11,13h1.02v1.02h-1.02z"/>
+    <path android:fillColor="#F6C445" android:pathData="M3,4h4.02v1.02h-4.02zM9,4h5.02v1.02h-5.02zM3,5h11.02v1.02h-11.02zM3,6h1.02v1.02h-1.02zM12,6h2.02v1.02h-2.02zM3,7h11.02v1.02h-11.02zM3,8h1.02v1.02h-1.02zM12,8h2.02v1.02h-2.02zM3,9h11.02v1.02h-11.02zM3,10h1.02v1.02h-1.02zM9,10h5.02v1.02h-5.02zM3,11h7.02v2.02h-7.02z"/>
+    <path android:fillColor="#A1A1AA" android:pathData="M4,6h8.02v1.02h-8.02zM4,8h8.02v1.02h-8.02zM4,10h5.02v1.02h-5.02z"/>
+    <path android:fillColor="#B5E3FD" android:pathData="M7,1h1.02v1.02h-1.02z"/>
+    <path android:fillColor="#FFE68F" android:pathData="M2,3h4.02v1.02h-4.02zM10,3h3.02v1.02h-3.02zM2,4h1.02v9.02h-1.02z"/>
+    <path android:fillColor="#1B1B1F" android:pathData="M6,0h4.02v1.02h-4.02zM5,1h1.02v1.02h-1.02zM10,1h1.02v1.02h-1.02zM1,2h5.02v1.02h-5.02zM10,2h5.02v1.02h-5.02zM1,3h1.02v11.02h-1.02zM6,3h4.02v1.02h-4.02zM14,3h1.02v8.02h-1.02zM7,4h2.02v1.02h-2.02zM10,11h5.02v1.02h-5.02zM10,12h1.02v2.02h-1.02zM13,12h1.02v1.02h-1.02zM12,13h1.02v1.02h-1.02zM1,14h11.02v1.02h-11.02z"/>
+</vector>

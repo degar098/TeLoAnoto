@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launch animation: the notepad, still blank. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M34,42h32.02v32.02h-32.02z"/>
+    <path android:fillColor="#EA8C2E" android:pathData="M34,38h34.02v2.02h-34.02z"/>
+    <path android:fillColor="#FFE68F" android:pathData="M34,30h6.02v2.02h-6.02zM44,30h6.02v2.02h-6.02zM54,30h6.02v2.02h-6.02zM64,30h4.02v2.02h-4.02z"/>
+    <path android:fillColor="#F6C445" android:pathData="M34,32h6.02v2.02h-6.02zM44,32h6.02v2.02h-6.02zM54,32h6.02v2.02h-6.02zM64,32h4.02v2.02h-4.02zM34,34h34.02v4.02h-34.02z"/>
+    <path android:fillColor="#D4D4D8" android:pathData="M66,42h2.02v32.02h-2.02zM34,74h34.02v2.02h-34.02z"/>
+    <path android:fillColor="#1B1B1F" android:pathData="M40,24h4.02v4.02h-4.02zM50,24h4.02v4.02h-4.02zM60,24h4.02v4.02h-4.02zM32,28h38.02v2.02h-38.02zM32,30h2.02v10.02h-2.02zM40,30h4.02v4.02h-4.02zM50,30h4.02v4.02h-4.02zM60,30h4.02v4.02h-4.02zM68,30h2.02v10.02h-2.02zM32,40h38.02v2.02h-38.02zM32,42h2.02v34.02h-2.02zM68,42h2.02v34.02h-2.02zM32,76h38.02v2.02h-38.02z"/>
+</vector>

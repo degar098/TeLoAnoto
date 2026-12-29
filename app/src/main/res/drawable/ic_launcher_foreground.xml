@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TeLoAnoto launcher icon: a pixel notepad with a padlock. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#2FA4D6" android:pathData="M38,52h4.02v4.02h-4.02z"/>
+    <path android:fillColor="#A1A1AA" android:pathData="M46,44h18.02v2.02h-18.02zM68,50h2.02v2.02h-2.02zM46,52h8.02v2.02h-8.02zM68,52h4.02v2.02h-4.02zM70,54h2.02v6.02h-2.02zM46,60h6.02v2.02h-6.02zM46,68h4.02v2.02h-4.02z"/>
+    <path android:fillColor="#D4D4D8" android:pathData="M66,42h2.02v6.02h-2.02zM60,50h8.02v2.02h-8.02zM58,52h2.02v2.02h-2.02zM56,54h2.02v6.02h-2.02zM66,54h2.02v6.02h-2.02zM34,74h16.02v2.02h-16.02z"/>
+    <path android:fillColor="#FFE68F" android:pathData="M34,30h6.02v2.02h-6.02zM44,30h6.02v2.02h-6.02zM54,30h6.02v2.02h-6.02zM64,30h4.02v2.02h-4.02z"/>
+    <path android:fillColor="#3DB05C" android:pathData="M38,60h4.02v4.02h-4.02z"/>
+    <path android:fillColor="#A3262B" android:pathData="M74,62h2.02v14.02h-2.02zM52,76h24.02v2.02h-24.02z"/>
+    <path android:fillColor="#FF9C9C" android:pathData="M52,62h20.02v2.02h-20.02zM52,64h2.02v4.02h-2.02z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M34,42h32.02v2.02h-32.02zM34,44h4.02v4.02h-4.02zM42,44h4.02v2.02h-4.02zM64,44h2.02v2.02h-2.02zM42,46h24.02v2.02h-24.02zM34,48h24.02v2.02h-24.02zM34,50h22.02v2.02h-22.02zM58,50h2.02v2.02h-2.02zM34,52h4.02v4.02h-4.02zM42,52h4.02v2.02h-4.02zM56,52h2.02v2.02h-2.02zM42,54h12.02v2.02h-12.02zM60,54h6.02v6.02h-6.02zM34,56h20.02v4.02h-20.02zM34,60h4.02v4.02h-4.02zM42,60h4.02v2.02h-4.02zM42,62h8.02v2.02h-8.02zM34,64h16.02v4.02h-16.02zM62,66h4.02v8.02h-4.02zM34,68h4.02v4.02h-4.02zM42,68h4.02v2.02h-4.02zM42,70h8.02v2.02h-8.02zM34,72h16.02v2.02h-16.02z"/>
+    <path android:fillColor="#E5484D" android:pathData="M38,44h4.02v4.02h-4.02zM72,62h2.02v2.02h-2.02zM54,64h20.02v2.02h-20.02zM54,66h8.02v2.02h-8.02zM66,66h8.02v8.02h-8.02zM52,68h10.02v6.02h-10.02zM52,74h22.02v2.02h-22.02z"/>
+    <path android:fillColor="#F6C445" android:pathData="M34,32h6.02v2.02h-6.02zM44,32h6.02v2.02h-6.02zM54,32h6.02v2.02h-6.02zM64,32h4.02v2.02h-4.02zM34,34h34.02v4.02h-34.02z"/>
+    <path android:fillColor="#EA8C2E" android:pathData="M34,38h34.02v2.02h-34.02zM38,68h4.02v4.02h-4.02z"/>
+    <path android:fillColor="#1B1B1F" android:pathData="M40,24h4.02v4.02h-4.02zM50,24h4.02v4.02h-4.02zM60,24h4.02v4.02h-4.02zM32,28h38.02v2.02h-38.02zM32,30h2.02v10.02h-2.02zM40,30h4.02v4.02h-4.02zM50,30h4.02v4.02h-4.02zM60,30h4.02v4.02h-4.02zM68,30h2.02v10.02h-2.02zM32,40h38.02v2.02h-38.02zM32,42h2.02v34.02h-2.02zM68,42h2.02v6.02h-2.02zM58,48h12.02v2.02h-12.02zM56,50h2.02v2.02h-2.02zM70,50h2.02v2.02h-2.02zM54,52h2.02v8.02h-2.02zM60,52h8.02v2.02h-8.02zM72,52h2.02v8.02h-2.02zM58,54h2.02v6.02h-2.02zM68,54h2.02v6.02h-2.02zM52,60h24.02v2.02h-24.02zM50,62h2.02v14.02h-2.02zM76,62h2.02v16.02h-2.02zM32,76h20.02v2.02h-20.02zM52,78h24.02v2.02h-24.02z"/>
+</vector>

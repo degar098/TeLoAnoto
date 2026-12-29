@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Common -->
+    <string name="back">戻る</string>
+    <string name="cancel">キャンセル</string>
+    <string name="accept">OK</string>
+    <string name="next">次へ</string>
+    <string name="delete">削除</string>
+    <string name="try_again">もう一度試す</string>
+    <string name="save_failed">最後の変更を保存できませんでした。スマートフォンの空き容量を確認してください。</string>
+    <string name="limit_reached">これ以上テキストは入りません。はみ出した分は追加されませんでした。</string>
+    <string name="untitled">無題</string>
+
+    <!-- Note types -->
+    <string name="type_note">自由メモ</string>
+    <string name="type_tasks">タスク</string>
+    <string name="type_reminder">リマインダー</string>
+    <string name="type_shopping">買い物リスト</string>
+    <string name="type_diary">日記</string>
+    <string name="type_passwords">パスワード</string>
+    <string name="type_note_desc">アイデアや覚え書きのための自由なテキスト</string>
+    <string name="type_tasks_desc">期限付きのやること</string>
+    <string name="type_reminder_desc">選んだ時刻に通知するテキスト</string>
+    <string name="type_shopping_desc">チェックしていく商品</string>
+    <string name="type_diary_desc">1日1ページ、暗号化。スマートフォンのPINで開きます</string>
+    <string name="type_passwords_desc">暗号化。スマートフォンのPINで開きます</string>
+
+    <!-- Notes screen -->
+    <string name="search_notes">メモを検索</string>
+    <string name="clear_search">検索をクリア</string>
+    <string name="filter_all">すべて</string>
+    <string name="new_note">新しいメモ</string>
+    <string name="empty_title">まだメモがありません</string>
+    <string name="empty_body">「新しいメモ」をタップして最初のメモを作成しましょう。</string>
+    <string name="no_results">一致するメモはありません。</string>
+    <string name="card_empty">空</string>
+    <string name="card_protected">PINで保護</string>
+    <string name="card_progress">%2$d件中%1$d件</string>
+    <string name="card_more_items">ほか%1$d件</string>
+
+    <!-- Pinned notes -->
+    <string name="pin_note">メモを固定</string>
+    <string name="unpin_note">固定を解除</string>
+    <string name="pinned">固定中</string>
+    <string name="pin_limit">固定できるメモは%1$d件までです。先に1件の固定を解除してください。</string>
+    <string name="section_pinned">固定したメモ</string>
+    <string name="section_others">その他のメモ</string>
+
+    <!-- New note dialog -->
+    <string name="note_title">メモのタイトル</string>
+    <string name="note_type">メモの種類</string>
+    <string name="create">作成</string>
+
+    <!-- Before creating a protected note -->
+    <string name="consent_title_passwords">パスワードの保護について</string>
+    <string name="consent_title_diary">日記の保護について</string>
+    <string name="consent_encryption_title">暗号化して保存します</string>
+    <string name="consent_encryption_body">暗号化すると、書いた内容は読めないデータに変わります。読むには、Androidがこのスマートフォンに保管している鍵が必要です。アプリのファイルをコピーされても、保存した内容は読まれません。</string>
+    <string name="consent_pin_title">PINを求める理由</string>
+    <string name="consent_pin_body">Androidは、スマートフォンのロック解除に使うPIN、パターン、パスワードを確認した後にだけ、その鍵の使用を許可します。別の暗証番号を覚える必要はありません。TeLoAnotoがPINを見たり保存したりすることはありません。Androidが確認し、正しかったかどうかだけを伝えます。</string>
+    <string name="consent_loss_title">復元できないもの</string>
+    <string name="consent_loss_body">画面ロックをなくす、アプリをアンインストールする、またはスマートフォンを紛失すると、このメモの内容は失われます。ただし、設定でこのメモを含むバックアップを作成していれば復元できます。PINを変更しても影響はありません。</string>
+    <string name="consent_visible_title">タイトルは見えます</string>
+    <string name="consent_visible_body">メモのタイトルは暗号化されません。秘密の内容は書かないでください。</string>
+    <string name="consent_accept">同意する</string>
+
+    <!-- Settings -->
+    <string name="settings">設定</string>
+    <string name="settings_language">言語</string>
+    <string name="language_system">スマートフォンと同じ</string>
+    <string name="settings_text_size">文字サイズ</string>
+    <string name="settings_sample">メモの表示例：明日は12月24日！</string>
+    <string name="size_smaller">文字を小さく</string>
+    <string name="size_larger">文字を大きく</string>
+    <string name="size_percent">%1$d%%</string>
+    <string name="settings_font">フォント</string>
+    <string name="font_system">スマートフォンのフォント</string>
+    <string name="settings_custom_fonts">追加したフォント</string>
+    <string name="font_import">フォントを読み込む</string>
+    <string name="font_import_body">.ttfまたは.otfファイルを選んでください。信頼できるサイトのフォントを使いましょう。</string>
+    <string name="font_added">フォントを追加しました：%1$s</string>
+    <string name="font_invalid">有効な.ttfまたは.otfフォントではありません。</string>
+    <string name="font_too_big">フォントが大きすぎます（最大25 MB）。</string>
+    <string name="font_failed">フォントを読み込めませんでした。</string>
+    <string name="font_remove">フォントを外す</string>
+    <string name="font_remove_question">このフォントを外しますか？</string>
+    <string name="font_remove_body">「%1$s」はアプリから外れます。元のファイルは削除されません。</string>
+
+    <!-- Backup -->
+    <string name="backup">バックアップ</string>
+    <string name="backup_open">バックアップの作成または復元</string>
+    <string name="backup_open_body">自分で決めたパスワードで暗号化されたファイル</string>
+    <string name="backup_create">バックアップを作成</string>
+    <string name="backup_create_body">メモを暗号化されたファイルに保存します。このスマートフォンでも別のスマートフォンでも、ここで決めたパスワードでのみ開けます。ゴミ箱の中身は含まれません。</string>
+    <string name="backup_include_diary">日記を含める</string>
+    <string name="backup_include_passwords">パスワードを含める</string>
+    <string name="backup_passwords_warning">パスワードがスマートフォンの外に出ます。ファイルとバックアップのパスワードを持つ人は、すべて読むことができます。</string>
+    <string name="backup_password">バックアップのパスワード</string>
+    <string name="backup_password_help">%1$d文字以上。いくつかの単語をつなげたフレーズは強力で覚えやすいです。</string>
+    <string name="backup_password_repeat">パスワードを再入力</string>
+    <string name="backup_password_mismatch">パスワードが一致しません。</string>
+    <string name="backup_forgotten_warning">このパスワードを忘れると、誰もバックアップを開けません。このスマートフォンだけに保管しないでください。</string>
+    <string name="backup_pin_title">保護されたメモのバックアップまたは復元</string>
+    <string name="backup_restore">バックアップを復元</string>
+    <string name="backup_restore_body">このスマートフォンにないメモをバックアップから追加し、ゴミ箱にあるメモを元に戻します。すでにあるメモは変わりません。</string>
+    <string name="backup_choose_file">ファイルを選ぶ</string>
+    <string name="backup_restore_password">このバックアップを作成したときのパスワードを入力してください。</string>
+    <string name="backup_restore_action">復元</string>
+    <string name="backup_working">暗号化または復号しています。数秒かかることがあります…</string>
+    <string name="backup_created">バックアップを作成しました</string>
+    <string name="backup_created_body">保存したメモ：%1$d件。</string>
+    <string name="backup_unreadable">鍵が存在しないため含められなかったメモ：%1$d件。</string>
+    <string name="backup_restored">バックアップを復元しました</string>
+    <string name="backup_restored_body">追加したメモ：%1$d件。\nすでにあったメモ：%2$d件。</string>
+    <string name="backup_not_created">バックアップは作成されませんでした</string>
+    <string name="backup_nothing">この設定では保存するメモがありません。</string>
+    <string name="backup_cannot_open">バックアップを開けませんでした</string>
+    <string name="backup_wrong_password">パスワードが違うか、ファイルが破損または変更されています。</string>
+    <string name="backup_invalid">TeLoAnotoのバックアップではないか、新しいバージョンで作成されたファイルです。</string>
+    <string name="backup_failed">問題が発生しました</string>
+    <string name="backup_failed_body">完了できませんでした。メモは変わっていません。もう一度お試しください。</string>
+
+    <!-- Widget -->
+    <string name="widget_label">ホーム画面のメモ</string>
+    <string name="widget_description">買い物リスト、タスク、リマインダー、自由メモをいつでも見える場所に。</string>
+    <string name="widget_choose">メモを選ぶ</string>
+    <string name="widget_notice">選んだメモは、PINなしでホーム画面に表示されます。そのため、日記とパスワードはここに表示されません。</string>
+    <string name="widget_no_notes">表示できるメモがまだありません。買い物リスト、タスク、リマインダー、自由メモのいずれかを作成して、ウィジェットをもう一度追加してください。</string>
+    <string name="widget_open_app">TeLoAnotoを開く</string>
+    <string name="widget_empty_list">タップして追加</string>
+    <string name="widget_mark">チェックする</string>
+
+    <!-- Editor -->
+    <string name="title_hint">タイトル</string>
+    <string name="title_edit">タイトルを変更</string>
+    <string name="title_done">完了</string>
+    <string name="delete_note">メモを削除</string>
+    <string name="delete_note_question">このメモをゴミ箱に移動しますか？</string>
+    <string name="delete_reminder_body">「%1$s」を削除します。通知は届かなくなります。%2$d日間はゴミ箱から元に戻せます。</string>
+    <string name="delete_shopping_body">「%1$s」を商品ごと削除します。%2$d日間はゴミ箱から元に戻せます。</string>
+    <string name="delete_tasks_body">「%1$s」をタスクごと削除します。%2$d日間はゴミ箱から元に戻せます。</string>
+    <string name="delete_text_body">「%1$s」を書いた内容ごと削除します。%2$d日間はゴミ箱から元に戻せます。</string>
+    <string name="delete_passwords_body">「%1$s」を中のパスワードごと削除します。%2$d日間はゴミ箱から元に戻せます。ゴミ箱でも暗号化されたままです。</string>
+
+    <!-- Trash -->
+    <string name="trash">ゴミ箱</string>
+    <string name="trash_info">削除したメモは%1$d日間ここに残り、その後完全に消去されます。</string>
+    <string name="trash_nothing">ゴミ箱は空です</string>
+    <string name="trash_days_left">残り日数：%1$d</string>
+    <string name="trash_restore">元に戻す</string>
+    <string name="trash_delete">完全に削除</string>
+    <string name="trash_delete_question">完全に削除しますか？</string>
+    <string name="trash_delete_body">「%1$s」は復元できなくなります。</string>
+    <string name="trash_empty_action">空にする</string>
+    <string name="trash_empty_question">ゴミ箱を空にしますか？</string>
+    <string name="trash_empty_body">完全に消去されるメモ：%1$d件。元に戻せません。</string>
+    <string name="trash_pin_title">ゴミ箱の保護されたメモを使う</string>
+
+    <!-- Shared from other apps -->
+    <string name="share_title">自由メモとして保存</string>
+    <string name="share_save">保存</string>
+    <string name="share_saved">TeLoAnotoに保存しました。</string>
+    <string name="share_no_text">保存できるテキストがありません。</string>
+
+    <!-- Export -->
+    <string name="export">書き出す</string>
+    <string name="export_note">.txtに書き出す</string>
+    <string name="export_question">このメモを書き出しますか？</string>
+    <string name="export_body">スマートフォンの「ドキュメント」フォルダに.txtのコピーを保存します。</string>
+    <string name="export_diary_question">日記を暗号化せずに書き出しますか？</string>
+    <string name="export_diary_body">.txtファイルはPINを求めません。ドキュメントにアクセスできる人なら誰でも読めます。</string>
+    <string name="exported">ドキュメントに保存しました：%1$s</string>
+    <string name="export_failed">メモを書き出せませんでした。</string>
+    <string name="export_no_permission">ストレージの権限がないと書き出せません。</string>
+
+    <!-- Reminders -->
+    <string name="reminder_hint">リマインダーを書く…</string>
+    <string name="reminder_add">通知を追加</string>
+    <string name="reminder_remove">通知を外す</string>
+    <string name="reminder_past">その時刻は過ぎています。これからの時刻を選んでください。</string>
+    <string name="reminder_choose_time">通知の時刻</string>
+    <string name="reminder_notifications_off">通知がオフのため表示されません。タップしてオンにしてください。</string>
+    <string name="reminder_inexact">Androidが通知を数分遅らせることがあります。タップして時刻どおりの通知を許可してください。</string>
+    <string name="reminder_channel">リマインダー</string>
+    <string name="repeat_never">1回</string>
+    <string name="repeat_daily">毎日</string>
+    <string name="repeat_weekly">毎週</string>
+    <string name="repeat_monthly">毎月</string>
+    <string name="snooze_10_minutes">10分後</string>
+    <string name="snooze_1_hour">1時間後</string>
+    <string name="snooze_1_day">明日</string>
+
+    <!-- Free note -->
+    <string name="note_hint">自由に書いてください…</string>
+
+    <!-- Tasks -->
+    <string name="tasks_add_hint">タスクを追加</string>
+    <string name="tasks_done">完了（%1$d）</string>
+    <string name="tasks_clear_done">完了を削除</string>
+    <string name="tasks_mark">完了にする</string>
+    <string name="tasks_remove">タスクを削除</string>
+    <string name="tasks_add_date">日付を追加</string>
+    <string name="tasks_remove_date">日付を外す</string>
+    <string name="due_today">今日まで</string>
+    <string name="due_tomorrow">明日まで</string>
+    <string name="notice_add">期限を通知する</string>
+    <string name="notice_title">期限の通知</string>
+    <string name="notice_off">通知しない</string>
+    <string name="notice_same_day">当日</string>
+    <string name="notice_day_before">1日前</string>
+    <string name="notice_days_before">%1$d日前</string>
+    <string name="notice_week_before">1週間前</string>
+    <string name="notice_time">時刻：%1$s</string>
+
+    <!-- Diary -->
+    <string name="diary_hint">今日は何がありましたか？</string>
+    <string name="diary_hint_past">その日は何がありましたか？</string>
+    <string name="diary_previous">前の日</string>
+    <string name="diary_next">次の日</string>
+    <string name="diary_calendar">カレンダー</string>
+    <string name="diary_previous_month">前の月</string>
+    <string name="diary_next_month">次の月</string>
+    <string name="diary_today">今日へ</string>
+    <string name="diary_last_entry">最後の記入：%1$s</string>
+
+    <!-- Shopping list -->
+    <string name="shopping_add_hint">商品を追加</string>
+    <string name="shopping_add">追加</string>
+    <string name="shopping_done">購入済み（%1$d）</string>
+    <string name="shopping_clear_done">購入済みを削除</string>
+    <string name="shopping_mark">購入済みにする</string>
+    <string name="shopping_unmark">チェックを外す</string>
+    <string name="shopping_remove">商品を削除</string>
+
+    <!-- Passwords -->
+    <string name="unlock_title">保護されたメモ</string>
+    <string name="unlock_body">表示するには、スマートフォンのPIN、パターン、またはパスワードを確認してください。</string>
+    <string name="unlock_warning">画面ロックをなくすかアプリをアンインストールすると、このメモは、これを含むバックアップからしか復元できません。</string>
+    <string name="unlock">ロックを解除</string>
+    <string name="unlock_prompt_title">保護されたメモを開く</string>
+    <string name="unlock_failed">メモを開けませんでした。もう一度お試しください。</string>
+    <string name="no_screen_lock_title">画面ロックがありません</string>
+    <string name="no_screen_lock_body">保護されたメモを使うには、スマートフォンにPIN、パターン、またはパスワードが必要です。</string>
+    <string name="open_settings">設定を開く</string>
+    <string name="key_lost_title">復元できません</string>
+    <string name="key_lost_body">このメモの鍵はもう存在しません。画面ロックをなくすとAndroidが鍵を消去します。このメモを含むバックアップがある場合は、メモを削除してから設定で復元してください。</string>
+    <string name="lock_now">今すぐロック</string>
+    <string name="passwords_empty">最初のパスワードを追加しましょう。</string>
+    <string name="password_add">パスワードを追加</string>
+    <string name="password_service">サイトまたはアプリ</string>
+    <string name="password_user">ユーザー名またはメール</string>
+    <string name="password_password">パスワード</string>
+    <string name="password_note">メモ（任意）</string>
+    <string name="password_show">パスワードを表示</string>
+    <string name="password_hide">パスワードを隠す</string>
+    <string name="password_copy">パスワードをコピー</string>
+    <string name="user_copy">ユーザー名をコピー</string>
+    <string name="generator_open">パスワードを生成</string>
+    <string name="generator_title">ランダムなパスワード</string>
+    <string name="generator_another">別のものを生成</string>
+    <string name="generator_length">%1$d文字</string>
+    <string name="generator_shorter">1文字減らす</string>
+    <string name="generator_longer">1文字増やす</string>
+    <string name="generator_uppercase">大文字</string>
+    <string name="generator_digits">数字</string>
+    <string name="generator_symbols">記号</string>
+    <string name="generator_similar">似た文字を避ける（0とO、1とl）</string>
+    <string name="generator_use">使う</string>
+    <string name="generator_replace">置き換える</string>
+    <string name="generator_replace_question">パスワードを置き換えますか？</string>
+    <string name="generator_replace_body">ここに保存されているパスワードは失われます。まだ使っている場合は、サイトやアプリでも変更してください。古いパスワードを求められることがあるので、先にコピーしておきましょう。</string>
+    <string name="password_remove">このパスワードを削除</string>
+    <string name="password_remove_question">このパスワードを削除しますか？</string>
+    <string name="password_copied">コピーしました。約1分でクリップボードから消去されます。</string>
+    <string name="user_copied">ユーザー名をコピーしました。</string>
+    <string name="cannot_undo">元に戻せません。</string>
+
+    <!-- About -->
+    <string name="settings_about">このアプリについて</string>
+    <string name="settings_about_body">広告なし、アカウントなし、インターネット接続なし。ノートが端末の外に出ることはありません。</string>
+</resources>

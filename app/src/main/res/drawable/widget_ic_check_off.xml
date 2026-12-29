@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget checkbox, pending. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <path android:fillColor="#FFFFFF" android:pathData="M2,2h11.02v11.02h-11.02z"/>
+    <path android:fillColor="#D4D4D8" android:pathData="M13,2h1.02v11.02h-1.02zM2,13h12.02v1.02h-12.02z"/>
+    <path android:fillColor="#1B1B1F" android:pathData="M1,1h14.02v1.02h-14.02zM1,2h1.02v12.02h-1.02zM14,2h1.02v12.02h-1.02zM1,14h14.02v1.02h-14.02z"/>
+</vector>

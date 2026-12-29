@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Common -->
+    <string name="back">Indietro</string>
+    <string name="cancel">Annulla</string>
+    <string name="accept">OK</string>
+    <string name="next">Avanti</string>
+    <string name="delete">Elimina</string>
+    <string name="try_again">Riprova</string>
+    <string name="save_failed">Non è stato possibile salvare l\'ultima modifica. Controlla che ci sia spazio libero sul telefono.</string>
+    <string name="limit_reached">Qui non ci sta altro testo. La parte in più non è stata aggiunta.</string>
+    <string name="untitled">Senza titolo</string>
+
+    <!-- Note types -->
+    <string name="type_note">Nota libera</string>
+    <string name="type_tasks">Attività</string>
+    <string name="type_reminder">Promemoria</string>
+    <string name="type_shopping">Lista della spesa</string>
+    <string name="type_diary">Diario</string>
+    <string name="type_passwords">Password</string>
+    <string name="type_note_desc">Testo libero per idee e appunti</string>
+    <string name="type_tasks_desc">Cose da fare con data di consegna</string>
+    <string name="type_reminder_desc">Testo con un avviso all\'ora che scegli</string>
+    <string name="type_shopping_desc">Prodotti da spuntare</string>
+    <string name="type_diary_desc">Una pagina al giorno, cifrata; si apre con il PIN del telefono</string>
+    <string name="type_passwords_desc">Cifrate; si aprono con il PIN del telefono</string>
+
+    <!-- Notes screen -->
+    <string name="search_notes">Cerca note</string>
+    <string name="clear_search">Cancella ricerca</string>
+    <string name="filter_all">Tutte</string>
+    <string name="new_note">Nuova nota</string>
+    <string name="empty_title">Ancora nessuna nota</string>
+    <string name="empty_body">Tocca “Nuova nota” per creare la prima.</string>
+    <string name="no_results">Nessuna nota corrisponde.</string>
+    <string name="card_empty">Vuota</string>
+    <string name="card_protected">Protetta con PIN</string>
+    <string name="card_progress">%1$d di %2$d</string>
+    <string name="card_more_items">e altri %1$d</string>
+
+    <!-- Pinned notes -->
+    <string name="pin_note">Fissa nota</string>
+    <string name="unpin_note">Sblocca nota fissata</string>
+    <string name="pinned">Fissata</string>
+    <string name="pin_limit">Puoi fissare solo %1$d note. Prima togline una.</string>
+    <string name="section_pinned">Fissate</string>
+    <string name="section_others">Altre note</string>
+
+    <!-- New note dialog -->
+    <string name="note_title">Titolo della nota</string>
+    <string name="note_type">Tipo di nota</string>
+    <string name="create">Crea</string>
+
+    <!-- Before creating a protected note -->
+    <string name="consent_title_passwords">Come sono protette le tue password</string>
+    <string name="consent_title_diary">Come è protetto il tuo diario</string>
+    <string name="consent_encryption_title">Viene salvato cifrato</string>
+    <string name="consent_encryption_body">La cifratura trasforma ciò che scrivi in dati illeggibili. Si possono leggere solo con una chiave che Android conserva su questo telefono. Anche se qualcuno copia i file dell\'app, non potrà leggere ciò che hai salvato.</string>
+    <string name="consent_pin_title">Perché viene chiesto il tuo PIN</string>
+    <string name="consent_pin_body">Android permette di usare quella chiave solo dopo che confermi il PIN, la sequenza o la password con cui sblocchi il telefono. Così non devi ricordare altro. TeLoAnoto non vede né salva mai il tuo PIN: lo chiede Android e ci dice solo se era corretto.</string>
+    <string name="consent_loss_title">Cosa non si può recuperare</string>
+    <string name="consent_loss_body">Se togli il blocco schermo, disinstalli l\'app o perdi il telefono, il contenuto di questa nota va perso, a meno che tu non abbia creato nelle Impostazioni un backup che la include. Cambiare il PIN non ha effetto.</string>
+    <string name="consent_visible_title">Il titolo è visibile</string>
+    <string name="consent_visible_body">Il titolo della nota non viene cifrato. Non scriverci nulla di segreto.</string>
+    <string name="consent_accept">Accetto</string>
+
+    <!-- Settings -->
+    <string name="settings">Impostazioni</string>
+    <string name="settings_language">Lingua</string>
+    <string name="language_system">Quella del telefono</string>
+    <string name="settings_text_size">Dimensione del testo</string>
+    <string name="settings_sample">Ecco come appariranno le tue note: Domani, 24 dicembre!</string>
+    <string name="size_smaller">Testo più piccolo</string>
+    <string name="size_larger">Testo più grande</string>
+    <string name="size_percent">%1$d%%</string>
+    <string name="settings_font">Carattere</string>
+    <string name="font_system">Carattere del telefono</string>
+    <string name="settings_custom_fonts">I tuoi caratteri</string>
+    <string name="font_import">Importa carattere</string>
+    <string name="font_import_body">Scegli un file .ttf o .otf. Usa caratteri da siti di cui ti fidi.</string>
+    <string name="font_added">Carattere aggiunto: %1$s</string>
+    <string name="font_invalid">Questo file non è un carattere .ttf o .otf valido.</string>
+    <string name="font_too_big">Questo carattere è troppo grande (massimo 25 MB).</string>
+    <string name="font_failed">Non è stato possibile importare il carattere.</string>
+    <string name="font_remove">Rimuovi carattere</string>
+    <string name="font_remove_question">Rimuovere questo carattere?</string>
+    <string name="font_remove_body">“%1$s” non sarà più nell\'app. Il file originale non viene eliminato.</string>
+
+    <!-- Backup -->
+    <string name="backup">Backup</string>
+    <string name="backup_open">Crea o ripristina un backup</string>
+    <string name="backup_open_body">Un file cifrato con una password scelta da te</string>
+    <string name="backup_create">Crea backup</string>
+    <string name="backup_create_body">Salva le tue note in un file cifrato. Si può aprire solo con la password che scegli qui, su questo telefono o su un altro. Il contenuto del cestino non è incluso.</string>
+    <string name="backup_include_diary">Includi Diario</string>
+    <string name="backup_include_passwords">Includi Password</string>
+    <string name="backup_passwords_warning">Le tue password usciranno dal telefono. Chi ha il file e la password del backup potrà leggerle tutte.</string>
+    <string name="backup_password">Password del backup</string>
+    <string name="backup_password_help">Almeno %1$d caratteri. Una frase di più parole è robusta e facile da ricordare.</string>
+    <string name="backup_password_repeat">Ripeti la password</string>
+    <string name="backup_password_mismatch">Le password non coincidono.</string>
+    <string name="backup_forgotten_warning">Se dimentichi questa password, nessuno potrà aprire il backup. Non conservarla solo su questo telefono.</string>
+    <string name="backup_pin_title">Salvare o ripristinare note protette</string>
+    <string name="backup_restore">Ripristina backup</string>
+    <string name="backup_restore_body">Aggiunge le note del backup che non sono su questo telefono e toglie dal cestino quelle che si trovano lì. Quelle che hai già non cambiano.</string>
+    <string name="backup_choose_file">Scegli file</string>
+    <string name="backup_restore_password">Scrivi la password con cui hai creato questo backup.</string>
+    <string name="backup_restore_action">Ripristina</string>
+    <string name="backup_working">Cifratura o decifratura in corso. Può richiedere qualche secondo…</string>
+    <string name="backup_created">Backup creato</string>
+    <string name="backup_created_body">Note salvate: %1$d.</string>
+    <string name="backup_unreadable">Note non incluse perché la loro chiave non esiste più: %1$d.</string>
+    <string name="backup_restored">Backup ripristinato</string>
+    <string name="backup_restored_body">Note aggiunte: %1$d.\nGià sul telefono: %2$d.</string>
+    <string name="backup_not_created">Il backup non è stato creato</string>
+    <string name="backup_nothing">Non ci sono note da salvare con queste opzioni.</string>
+    <string name="backup_cannot_open">Non è stato possibile aprire il backup</string>
+    <string name="backup_wrong_password">La password è sbagliata, oppure il file è danneggiato o è stato modificato.</string>
+    <string name="backup_invalid">Questo file non è un backup di TeLoAnoto, o è stato creato con una versione più recente.</string>
+    <string name="backup_failed">Qualcosa è andato storto</string>
+    <string name="backup_failed_body">L\'operazione non è stata completata e le tue note non sono cambiate. Riprova.</string>
+
+    <!-- Widget -->
+    <string name="widget_label">Nota nella schermata Home</string>
+    <string name="widget_description">Una lista della spesa, attività, un promemoria o una nota libera sempre in vista.</string>
+    <string name="widget_choose">Scegli nota</string>
+    <string name="widget_notice">Ciò che scegli sarà visibile nella schermata Home senza chiedere il PIN. Per questo Diario e Password non compaiono qui.</string>
+    <string name="widget_no_notes">Non ci sono ancora note da mostrare. Crea una lista della spesa, una di attività, un promemoria o una nota libera e aggiungi di nuovo il widget.</string>
+    <string name="widget_open_app">Apri TeLoAnoto</string>
+    <string name="widget_empty_list">Tocca per aggiungere qualcosa</string>
+    <string name="widget_mark">Spunta</string>
+
+    <!-- Editor -->
+    <string name="title_hint">Titolo</string>
+    <string name="title_edit">Cambia titolo</string>
+    <string name="title_done">Fatto</string>
+    <string name="delete_note">Elimina nota</string>
+    <string name="delete_note_question">Spostare questa nota nel cestino?</string>
+    <string name="delete_reminder_body">“%1$s” verrà eliminata e il suo avviso non suonerà. Potrai recuperarla dal cestino per %2$d giorni.</string>
+    <string name="delete_shopping_body">“%1$s” verrà eliminata con tutti i suoi prodotti. Potrai recuperarla dal cestino per %2$d giorni.</string>
+    <string name="delete_tasks_body">“%1$s” verrà eliminata con tutte le sue attività. Potrai recuperarla dal cestino per %2$d giorni.</string>
+    <string name="delete_text_body">“%1$s” verrà eliminata con tutto ciò che hai scritto. Potrai recuperarla dal cestino per %2$d giorni.</string>
+    <string name="delete_passwords_body">“%1$s” verrà eliminata con tutte le password che contiene. Potrai recuperarla dal cestino per %2$d giorni. Lì resta cifrata.</string>
+
+    <!-- Trash -->
+    <string name="trash">Cestino</string>
+    <string name="trash_info">Le note eliminate restano qui %1$d giorni, poi vengono cancellate per sempre.</string>
+    <string name="trash_nothing">Il cestino è vuoto</string>
+    <string name="trash_days_left">Giorni rimasti: %1$d</string>
+    <string name="trash_restore">Ripristina</string>
+    <string name="trash_delete">Elimina per sempre</string>
+    <string name="trash_delete_question">Eliminare per sempre?</string>
+    <string name="trash_delete_body">“%1$s” non si potrà recuperare.</string>
+    <string name="trash_empty_action">Svuota</string>
+    <string name="trash_empty_question">Svuotare il cestino?</string>
+    <string name="trash_empty_body">Note che verranno cancellate per sempre: %1$d. Non si può annullare.</string>
+    <string name="trash_pin_title">Usare note protette del cestino</string>
+
+    <!-- Shared from other apps -->
+    <string name="share_title">Salva come nota libera</string>
+    <string name="share_save">Salva</string>
+    <string name="share_saved">Salvato in TeLoAnoto.</string>
+    <string name="share_no_text">Non c\'è testo da salvare.</string>
+
+    <!-- Export -->
+    <string name="export">Esporta</string>
+    <string name="export_note">Esporta in .txt</string>
+    <string name="export_question">Esportare questa nota?</string>
+    <string name="export_body">Una copia .txt verrà salvata nella cartella Documenti del telefono.</string>
+    <string name="export_diary_question">Esportare il diario senza cifratura?</string>
+    <string name="export_diary_body">Il file .txt non chiede il PIN: potrà leggerlo chiunque abbia accesso ai tuoi documenti.</string>
+    <string name="exported">Salvato in Documenti: %1$s</string>
+    <string name="export_failed">Non è stato possibile esportare la nota.</string>
+    <string name="export_no_permission">Senza il permesso di archiviazione non si può esportare.</string>
+
+    <!-- Reminders -->
+    <string name="reminder_hint">Scrivi il tuo promemoria…</string>
+    <string name="reminder_add">Aggiungi avviso</string>
+    <string name="reminder_remove">Rimuovi avviso</string>
+    <string name="reminder_past">Quell\'ora è già passata. Scegline una futura.</string>
+    <string name="reminder_choose_time">Ora dell\'avviso</string>
+    <string name="reminder_notifications_off">Le notifiche sono disattivate, quindi l\'avviso non si vedrà. Tocca per attivarle.</string>
+    <string name="reminder_inexact">Android può ritardare l\'avviso di diversi minuti. Tocca per consentire avvisi puntuali.</string>
+    <string name="reminder_channel">Promemoria</string>
+    <string name="repeat_never">Una volta</string>
+    <string name="repeat_daily">Ogni giorno</string>
+    <string name="repeat_weekly">Ogni settimana</string>
+    <string name="repeat_monthly">Ogni mese</string>
+    <string name="snooze_10_minutes">10 min</string>
+    <string name="snooze_1_hour">1 ora</string>
+    <string name="snooze_1_day">Domani</string>
+
+    <!-- Free note -->
+    <string name="note_hint">Scrivi quello che vuoi…</string>
+
+    <!-- Tasks -->
+    <string name="tasks_add_hint">Aggiungi attività</string>
+    <string name="tasks_done">Completate (%1$d)</string>
+    <string name="tasks_clear_done">Rimuovi completate</string>
+    <string name="tasks_mark">Segna come completata</string>
+    <string name="tasks_remove">Rimuovi attività</string>
+    <string name="tasks_add_date">Aggiungi data</string>
+    <string name="tasks_remove_date">Rimuovi data</string>
+    <string name="due_today">Per oggi</string>
+    <string name="due_tomorrow">Per domani</string>
+    <string name="notice_add">Avvisami delle scadenze</string>
+    <string name="notice_title">Avvisa delle scadenze</string>
+    <string name="notice_off">Non avvisare</string>
+    <string name="notice_same_day">Il giorno stesso</string>
+    <string name="notice_day_before">1 giorno prima</string>
+    <string name="notice_days_before">%1$d giorni prima</string>
+    <string name="notice_week_before">1 settimana prima</string>
+    <string name="notice_time">Ora: %1$s</string>
+
+    <!-- Diary -->
+    <string name="diary_hint">Cos\'è successo oggi?</string>
+    <string name="diary_hint_past">Cos\'è successo quel giorno?</string>
+    <string name="diary_previous">Giorno precedente</string>
+    <string name="diary_next">Giorno successivo</string>
+    <string name="diary_calendar">Calendario</string>
+    <string name="diary_previous_month">Mese precedente</string>
+    <string name="diary_next_month">Mese successivo</string>
+    <string name="diary_today">Vai a oggi</string>
+    <string name="diary_last_entry">Ultima pagina scritta: %1$s</string>
+
+    <!-- Shopping list -->
+    <string name="shopping_add_hint">Aggiungi prodotto</string>
+    <string name="shopping_add">Aggiungi</string>
+    <string name="shopping_done">Comprati (%1$d)</string>
+    <string name="shopping_clear_done">Rimuovi comprati</string>
+    <string name="shopping_mark">Segna come comprato</string>
+    <string name="shopping_unmark">Togli spunta</string>
+    <string name="shopping_remove">Rimuovi prodotto</string>
+
+    <!-- Passwords -->
+    <string name="unlock_title">Nota protetta</string>
+    <string name="unlock_body">Conferma il PIN, la sequenza o la password del telefono per vederla.</string>
+    <string name="unlock_warning">Se togli il blocco schermo del telefono o disinstalli l\'app, questa nota si potrà recuperare solo con un backup che la include.</string>
+    <string name="unlock">Sblocca</string>
+    <string name="unlock_prompt_title">Apri nota protetta</string>
+    <string name="unlock_failed">Non è stato possibile aprire la nota. Riprova.</string>
+    <string name="no_screen_lock_title">Manca il blocco schermo</string>
+    <string name="no_screen_lock_body">Per usare le note protette, il telefono deve avere un PIN, una sequenza o una password.</string>
+    <string name="open_settings">Apri impostazioni</string>
+    <string name="key_lost_title">Non si può recuperare</string>
+    <string name="key_lost_body">La chiave di questa nota non esiste più. Android la cancella quando si toglie il blocco schermo. Se hai un backup con questa nota, elimina la nota e ripristinala dalle Impostazioni.</string>
+    <string name="lock_now">Blocca ora</string>
+    <string name="passwords_empty">Aggiungi la tua prima password.</string>
+    <string name="password_add">Aggiungi password</string>
+    <string name="password_service">Sito o app</string>
+    <string name="password_user">Nome utente o e-mail</string>
+    <string name="password_password">Password</string>
+    <string name="password_note">Nota (facoltativa)</string>
+    <string name="password_show">Mostra password</string>
+    <string name="password_hide">Nascondi password</string>
+    <string name="password_copy">Copia password</string>
+    <string name="user_copy">Copia nome utente</string>
+    <string name="generator_open">Genera password</string>
+    <string name="generator_title">Password casuale</string>
+    <string name="generator_another">Genera un\'altra</string>
+    <string name="generator_length">%1$d caratteri</string>
+    <string name="generator_shorter">Un carattere in meno</string>
+    <string name="generator_longer">Un carattere in più</string>
+    <string name="generator_uppercase">Maiuscole</string>
+    <string name="generator_digits">Numeri</string>
+    <string name="generator_symbols">Simboli</string>
+    <string name="generator_similar">Evita simili (0 e O, 1 e l)</string>
+    <string name="generator_use">Usa</string>
+    <string name="generator_replace">Sostituisci</string>
+    <string name="generator_replace_question">Sostituire la password?</string>
+    <string name="generator_replace_body">La password già salvata qui andrà persa. Se la usi ancora, cambiala anche nel sito o nell\'app; potrebbe esserti chiesta quella vecchia, quindi copiala prima.</string>
+    <string name="password_remove">Rimuovi questa password</string>
+    <string name="password_remove_question">Rimuovere questa password?</string>
+    <string name="password_copied">Copiata. Viene cancellata dagli appunti dopo circa un minuto.</string>
+    <string name="user_copied">Nome utente copiato.</string>
+    <string name="cannot_undo">Non si può annullare.</string>
+
+    <!-- About -->
+    <string name="settings_about">Informazioni</string>
+    <string name="settings_about_body">Niente pubblicità, account o internet: le tue note non lasciano il telefono.</string>
+</resources>

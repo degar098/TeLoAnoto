@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launch animation: blue background and light disc (stars are separate). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#1C6EA4" android:pathData="M0,0h108v108h-108z"/>
+    <path android:fillColor="#2FA4D6" android:pathData="M44,24h20.02v2.02h-20.02zM40,26h28.02v2.02h-28.02zM36,28h36.02v2.02h-36.02zM34,30h40.02v2.02h-40.02zM32,32h44.02v2.02h-44.02zM30,34h48.02v2.02h-48.02zM28,36h52.02v4.02h-52.02zM26,40h56.02v4.02h-56.02zM24,44h60.02v20.02h-60.02zM26,64h56.02v4.02h-56.02zM28,68h52.02v4.02h-52.02zM30,72h48.02v2.02h-48.02zM32,74h44.02v2.02h-44.02zM34,76h40.02v2.02h-40.02zM36,78h36.02v2.02h-36.02zM40,80h28.02v2.02h-28.02zM44,82h20.02v2.02h-20.02z"/>
+</vector>

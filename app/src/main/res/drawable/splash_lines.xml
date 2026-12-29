@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launch animation: what gets written on the notepad. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#E5484D" android:pathData="M38,44h4.02v4.02h-4.02z"/>
+    <path android:fillColor="#A1A1AA" android:pathData="M46,44h18.02v2.02h-18.02zM46,52h14.02v2.02h-14.02zM46,60h18.02v2.02h-18.02zM46,68h18.02v2.02h-18.02z"/>
+    <path android:fillColor="#3DB05C" android:pathData="M38,60h4.02v4.02h-4.02z"/>
+    <path android:fillColor="#EA8C2E" android:pathData="M38,68h4.02v4.02h-4.02z"/>
+    <path android:fillColor="#2FA4D6" android:pathData="M38,52h4.02v4.02h-4.02z"/>
+</vector>

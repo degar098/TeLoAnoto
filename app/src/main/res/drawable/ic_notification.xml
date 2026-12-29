@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status bar icon: the bell silhouette. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <path android:fillColor="#FFFFFF" android:pathData="M7,0h2.02v1.02h-2.02zM6,1h4.02v1.02h-4.02zM4,2h8.02v1.02h-8.02zM3,3h10.02v2.02h-10.02zM2,5h12.02v5.02h-12.02zM1,10h14.02v2.02h-14.02zM0,12h16.02v2.02h-16.02zM6,14h4.02v1.02h-4.02zM7,15h2.02v1.02h-2.02z"/>
+</vector>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same background as the app, so nothing flashes white before Compose draws. -->
+    <style name="Theme.TeLoAnoto" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/app_background</item>
+    </style>
+
+    <!-- ShareActivity: just a dialog over the other app. -->
+    <style name="Theme.TeLoAnoto.Dialog">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <!-- Launch screen: just the background, StartupAnimation takes over. -->
+    <style name="Theme.TeLoAnoto.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/app_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
+        <item name="postSplashScreenTheme">@style/Theme.TeLoAnoto</item>
+    </style>
+</resources>

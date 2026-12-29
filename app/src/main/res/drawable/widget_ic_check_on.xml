@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget checkbox, done. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <path android:fillColor="#3DB05C" android:pathData="M11,4h1.02v1.02h-1.02zM10,5h2.02v1.02h-2.02zM9,6h2.02v1.02h-2.02zM4,7h1.02v1.02h-1.02zM8,7h2.02v1.02h-2.02zM4,8h2.02v1.02h-2.02zM7,8h2.02v1.02h-2.02zM5,9h3.02v1.02h-3.02zM6,10h1.02v1.02h-1.02z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M2,2h11.02v2.02h-11.02zM2,4h9.02v1.02h-9.02zM12,4h1.02v2.02h-1.02zM2,5h8.02v1.02h-8.02zM2,6h7.02v1.02h-7.02zM11,6h2.02v1.02h-2.02zM2,7h2.02v2.02h-2.02zM5,7h3.02v1.02h-3.02zM10,7h3.02v1.02h-3.02zM6,8h1.02v1.02h-1.02zM9,8h4.02v1.02h-4.02zM2,9h3.02v1.02h-3.02zM8,9h5.02v1.02h-5.02zM2,10h4.02v1.02h-4.02zM7,10h6.02v1.02h-6.02zM2,11h11.02v2.02h-11.02z"/>
+    <path android:fillColor="#D4D4D8" android:pathData="M13,2h1.02v11.02h-1.02zM2,13h12.02v1.02h-12.02z"/>
+    <path android:fillColor="#1B1B1F" android:pathData="M1,1h14.02v1.02h-14.02zM1,2h1.02v12.02h-1.02zM14,2h1.02v12.02h-1.02zM1,14h14.02v1.02h-14.02z"/>
+</vector>

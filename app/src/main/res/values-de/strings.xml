@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Common -->
+    <string name="back">Zurück</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="accept">OK</string>
+    <string name="next">Weiter</string>
+    <string name="delete">Löschen</string>
+    <string name="try_again">Erneut versuchen</string>
+    <string name="save_failed">Die letzte Änderung konnte nicht gespeichert werden. Prüfe, ob auf dem Handy noch Speicher frei ist.</string>
+    <string name="limit_reached">Hier passt kein weiterer Text hinein. Der Rest wurde nicht hinzugefügt.</string>
+    <string name="untitled">Ohne Titel</string>
+
+    <!-- Note types -->
+    <string name="type_note">Freie Notiz</string>
+    <string name="type_tasks">Aufgaben</string>
+    <string name="type_reminder">Erinnerung</string>
+    <string name="type_shopping">Einkaufsliste</string>
+    <string name="type_diary">Tagebuch</string>
+    <string name="type_passwords">Passwörter</string>
+    <string name="type_note_desc">Freier Text für Ideen und Notizen</string>
+    <string name="type_tasks_desc">Aufgaben mit Abgabedatum</string>
+    <string name="type_reminder_desc">Text mit Hinweis zur gewählten Uhrzeit</string>
+    <string name="type_shopping_desc">Produkte zum Abhaken</string>
+    <string name="type_diary_desc">Eine Seite pro Tag, verschlüsselt; öffnet sich mit der PIN des Handys</string>
+    <string name="type_passwords_desc">Verschlüsselt; öffnen sich mit der PIN des Handys</string>
+
+    <!-- Notes screen -->
+    <string name="search_notes">Notizen suchen</string>
+    <string name="clear_search">Suche löschen</string>
+    <string name="filter_all">Alle</string>
+    <string name="new_note">Neue Notiz</string>
+    <string name="empty_title">Noch keine Notizen</string>
+    <string name="empty_body">Tippe auf „Neue Notiz“, um die erste zu erstellen.</string>
+    <string name="no_results">Keine passenden Notizen.</string>
+    <string name="card_empty">Leer</string>
+    <string name="card_protected">Mit PIN geschützt</string>
+    <string name="card_progress">%1$d von %2$d</string>
+    <string name="card_more_items">und %1$d weitere</string>
+
+    <!-- Pinned notes -->
+    <string name="pin_note">Notiz anheften</string>
+    <string name="unpin_note">Notiz lösen</string>
+    <string name="pinned">Angeheftet</string>
+    <string name="pin_limit">Du kannst nur %1$d Notizen anheften. Löse zuerst eine.</string>
+    <string name="section_pinned">Angeheftet</string>
+    <string name="section_others">Andere Notizen</string>
+
+    <!-- New note dialog -->
+    <string name="note_title">Titel der Notiz</string>
+    <string name="note_type">Art der Notiz</string>
+    <string name="create">Erstellen</string>
+
+    <!-- Before creating a protected note -->
+    <string name="consent_title_passwords">So werden deine Passwörter geschützt</string>
+    <string name="consent_title_diary">So wird dein Tagebuch geschützt</string>
+    <string name="consent_encryption_title">Es wird verschlüsselt gespeichert</string>
+    <string name="consent_encryption_body">Die Verschlüsselung macht das, was du schreibst, zu unlesbaren Daten. Lesen lassen sie sich nur mit einem Schlüssel, den Android auf diesem Handy aufbewahrt. Selbst wenn jemand die Dateien der App kopiert, kann er nicht lesen, was du gespeichert hast.</string>
+    <string name="consent_pin_title">Warum nach deiner PIN gefragt wird</string>
+    <string name="consent_pin_body">Android gibt diesen Schlüssel erst frei, wenn du die PIN, das Muster oder das Passwort bestätigst, mit dem du das Handy entsperrst. So musst du dir nichts Weiteres merken. TeLoAnoto sieht und speichert deine PIN nie: Android fragt danach und sagt uns nur, ob sie richtig war.</string>
+    <string name="consent_loss_title">Was sich nicht wiederherstellen lässt</string>
+    <string name="consent_loss_body">Wenn du die Displaysperre entfernst, die App deinstallierst oder das Handy verlierst, geht der Inhalt dieser Notiz verloren, außer du hast in den Einstellungen eine Sicherung erstellt, die sie enthält. Deine PIN zu ändern hat keine Auswirkung.</string>
+    <string name="consent_visible_title">Der Titel ist sichtbar</string>
+    <string name="consent_visible_body">Der Titel der Notiz wird nicht verschlüsselt. Schreibe dort nichts Geheimes hinein.</string>
+    <string name="consent_accept">Ich akzeptiere</string>
+
+    <!-- Settings -->
+    <string name="settings">Einstellungen</string>
+    <string name="settings_language">Sprache</string>
+    <string name="language_system">Wie das Handy</string>
+    <string name="settings_text_size">Schriftgröße</string>
+    <string name="settings_sample">So sehen deine Notizen aus: Morgen, 24. Dezember!</string>
+    <string name="size_smaller">Kleinere Schrift</string>
+    <string name="size_larger">Größere Schrift</string>
+    <string name="size_percent">%1$d %%</string>
+    <string name="settings_font">Schriftart</string>
+    <string name="font_system">Schriftart des Handys</string>
+    <string name="settings_custom_fonts">Deine Schriftarten</string>
+    <string name="font_import">Schriftart importieren</string>
+    <string name="font_import_body">Wähle eine .ttf- oder .otf-Datei. Nutze Schriftarten von Seiten, denen du vertraust.</string>
+    <string name="font_added">Schriftart hinzugefügt: %1$s</string>
+    <string name="font_invalid">Diese Datei ist keine gültige .ttf- oder .otf-Schriftart.</string>
+    <string name="font_too_big">Diese Schriftart ist zu groß (höchstens 25 MB).</string>
+    <string name="font_failed">Die Schriftart konnte nicht importiert werden.</string>
+    <string name="font_remove">Schriftart entfernen</string>
+    <string name="font_remove_question">Diese Schriftart entfernen?</string>
+    <string name="font_remove_body">„%1$s“ ist dann nicht mehr in der App. Die Originaldatei wird nicht gelöscht.</string>
+
+    <!-- Backup -->
+    <string name="backup">Sicherung</string>
+    <string name="backup_open">Sicherung erstellen oder wiederherstellen</string>
+    <string name="backup_open_body">Eine Datei, verschlüsselt mit einem Passwort deiner Wahl</string>
+    <string name="backup_create">Sicherung erstellen</string>
+    <string name="backup_create_body">Speichert deine Notizen in einer verschlüsselten Datei. Sie lässt sich nur mit dem Passwort öffnen, das du hier wählst, auf diesem oder einem anderen Handy. Der Inhalt des Papierkorbs ist nicht enthalten.</string>
+    <string name="backup_include_diary">Tagebuch einschließen</string>
+    <string name="backup_include_passwords">Passwörter einschließen</string>
+    <string name="backup_passwords_warning">Deine Passwörter verlassen das Handy. Wer die Datei und das Passwort der Sicherung hat, kann sie alle lesen.</string>
+    <string name="backup_password">Passwort der Sicherung</string>
+    <string name="backup_password_help">Mindestens %1$d Zeichen. Ein Satz aus mehreren Wörtern ist stark und leicht zu merken.</string>
+    <string name="backup_password_repeat">Passwort wiederholen</string>
+    <string name="backup_password_mismatch">Die Passwörter stimmen nicht überein.</string>
+    <string name="backup_forgotten_warning">Wenn du dieses Passwort vergisst, kann niemand die Sicherung öffnen. Bewahre es nicht nur auf diesem Handy auf.</string>
+    <string name="backup_pin_title">Geschützte Notizen sichern oder wiederherstellen</string>
+    <string name="backup_restore">Sicherung wiederherstellen</string>
+    <string name="backup_restore_body">Fügt die Notizen der Sicherung hinzu, die nicht auf diesem Handy sind, und holt die aus dem Papierkorb zurück, die dort liegen. Vorhandene Notizen ändern sich nicht.</string>
+    <string name="backup_choose_file">Datei auswählen</string>
+    <string name="backup_restore_password">Gib das Passwort ein, mit dem du diese Sicherung erstellt hast.</string>
+    <string name="backup_restore_action">Wiederherstellen</string>
+    <string name="backup_working">Wird ver- oder entschlüsselt. Das kann einige Sekunden dauern…</string>
+    <string name="backup_created">Sicherung erstellt</string>
+    <string name="backup_created_body">Gespeicherte Notizen: %1$d.</string>
+    <string name="backup_unreadable">Notizen, die fehlen, weil ihr Schlüssel nicht mehr existiert: %1$d.</string>
+    <string name="backup_restored">Sicherung wiederhergestellt</string>
+    <string name="backup_restored_body">Hinzugefügte Notizen: %1$d.\nBereits auf dem Handy: %2$d.</string>
+    <string name="backup_not_created">Die Sicherung wurde nicht erstellt</string>
+    <string name="backup_nothing">Mit diesen Optionen gibt es keine Notizen zu speichern.</string>
+    <string name="backup_cannot_open">Die Sicherung konnte nicht geöffnet werden</string>
+    <string name="backup_wrong_password">Das Passwort ist falsch, oder die Datei ist beschädigt oder wurde verändert.</string>
+    <string name="backup_invalid">Diese Datei ist keine TeLoAnoto-Sicherung oder wurde mit einer neueren Version erstellt.</string>
+    <string name="backup_failed">Etwas ist schiefgelaufen</string>
+    <string name="backup_failed_body">Der Vorgang wurde nicht abgeschlossen und deine Notizen sind unverändert. Versuche es noch einmal.</string>
+
+    <!-- Widget -->
+    <string name="widget_label">Notiz auf dem Startbildschirm</string>
+    <string name="widget_description">Eine Einkaufsliste, Aufgaben, eine Erinnerung oder eine freie Notiz immer im Blick.</string>
+    <string name="widget_choose">Notiz auswählen</string>
+    <string name="widget_notice">Was du auswählst, ist auf dem Startbildschirm ohne PIN sichtbar. Darum erscheinen Tagebuch und Passwörter hier nicht.</string>
+    <string name="widget_no_notes">Es gibt noch keine Notizen zum Anzeigen. Erstelle eine Einkaufsliste, eine Aufgabenliste, eine Erinnerung oder eine freie Notiz und füge das Widget erneut hinzu.</string>
+    <string name="widget_open_app">TeLoAnoto öffnen</string>
+    <string name="widget_empty_list">Tippen, um etwas hinzuzufügen</string>
+    <string name="widget_mark">Abhaken</string>
+
+    <!-- Editor -->
+    <string name="title_hint">Titel</string>
+    <string name="title_edit">Titel ändern</string>
+    <string name="title_done">Fertig</string>
+    <string name="delete_note">Notiz löschen</string>
+    <string name="delete_note_question">Diese Notiz in den Papierkorb verschieben?</string>
+    <string name="delete_reminder_body">„%1$s“ wird gelöscht und der Hinweis erscheint nicht mehr. Du kannst die Notiz %2$d Tage lang aus dem Papierkorb zurückholen.</string>
+    <string name="delete_shopping_body">„%1$s“ wird mit allen Produkten gelöscht. Du kannst die Notiz %2$d Tage lang aus dem Papierkorb zurückholen.</string>
+    <string name="delete_tasks_body">„%1$s“ wird mit allen Aufgaben gelöscht. Du kannst die Notiz %2$d Tage lang aus dem Papierkorb zurückholen.</string>
+    <string name="delete_text_body">„%1$s“ wird mit allem, was du geschrieben hast, gelöscht. Du kannst die Notiz %2$d Tage lang aus dem Papierkorb zurückholen.</string>
+    <string name="delete_passwords_body">„%1$s“ wird mit allen enthaltenen Passwörtern gelöscht. Du kannst die Notiz %2$d Tage lang aus dem Papierkorb zurückholen. Dort bleibt sie verschlüsselt.</string>
+
+    <!-- Trash -->
+    <string name="trash">Papierkorb</string>
+    <string name="trash_info">Gelöschte Notizen bleiben %1$d Tage hier und werden dann endgültig gelöscht.</string>
+    <string name="trash_nothing">Der Papierkorb ist leer</string>
+    <string name="trash_days_left">Verbleibende Tage: %1$d</string>
+    <string name="trash_restore">Wiederherstellen</string>
+    <string name="trash_delete">Endgültig löschen</string>
+    <string name="trash_delete_question">Endgültig löschen?</string>
+    <string name="trash_delete_body">„%1$s“ lässt sich dann nicht wiederherstellen.</string>
+    <string name="trash_empty_action">Leeren</string>
+    <string name="trash_empty_question">Papierkorb leeren?</string>
+    <string name="trash_empty_body">Notizen, die endgültig gelöscht werden: %1$d. Das lässt sich nicht rückgängig machen.</string>
+    <string name="trash_pin_title">Geschützte Notizen aus dem Papierkorb verwenden</string>
+
+    <!-- Shared from other apps -->
+    <string name="share_title">Als freie Notiz speichern</string>
+    <string name="share_save">Speichern</string>
+    <string name="share_saved">In TeLoAnoto gespeichert.</string>
+    <string name="share_no_text">Darin ist kein Text zum Speichern.</string>
+
+    <!-- Export -->
+    <string name="export">Exportieren</string>
+    <string name="export_note">Als .txt exportieren</string>
+    <string name="export_question">Diese Notiz exportieren?</string>
+    <string name="export_body">Eine .txt-Kopie wird im Ordner „Dokumente“ deines Handys gespeichert.</string>
+    <string name="export_diary_question">Tagebuch unverschlüsselt exportieren?</string>
+    <string name="export_diary_body">Die .txt-Datei fragt nicht nach der PIN: Jeder mit Zugriff auf deine Dokumente kann sie lesen.</string>
+    <string name="exported">In „Dokumente“ gespeichert: %1$s</string>
+    <string name="export_failed">Die Notiz konnte nicht exportiert werden.</string>
+    <string name="export_no_permission">Ohne Speicherberechtigung ist kein Export möglich.</string>
+
+    <!-- Reminders -->
+    <string name="reminder_hint">Schreibe deine Erinnerung…</string>
+    <string name="reminder_add">Hinweis hinzufügen</string>
+    <string name="reminder_remove">Hinweis entfernen</string>
+    <string name="reminder_past">Diese Uhrzeit ist schon vorbei. Wähle eine zukünftige.</string>
+    <string name="reminder_choose_time">Uhrzeit des Hinweises</string>
+    <string name="reminder_notifications_off">Benachrichtigungen sind ausgeschaltet, daher wird der Hinweis nicht angezeigt. Tippe, um sie einzuschalten.</string>
+    <string name="reminder_inexact">Android kann den Hinweis um einige Minuten verzögern. Tippe, um pünktliche Hinweise zu erlauben.</string>
+    <string name="reminder_channel">Erinnerungen</string>
+    <string name="repeat_never">Einmal</string>
+    <string name="repeat_daily">Jeden Tag</string>
+    <string name="repeat_weekly">Jede Woche</string>
+    <string name="repeat_monthly">Jeden Monat</string>
+    <string name="snooze_10_minutes">10 Min.</string>
+    <string name="snooze_1_hour">1 Stunde</string>
+    <string name="snooze_1_day">Morgen</string>
+
+    <!-- Free note -->
+    <string name="note_hint">Schreib, was du willst…</string>
+
+    <!-- Tasks -->
+    <string name="tasks_add_hint">Aufgabe hinzufügen</string>
+    <string name="tasks_done">Erledigt (%1$d)</string>
+    <string name="tasks_clear_done">Erledigte entfernen</string>
+    <string name="tasks_mark">Als erledigt markieren</string>
+    <string name="tasks_remove">Aufgabe entfernen</string>
+    <string name="tasks_add_date">Datum hinzufügen</string>
+    <string name="tasks_remove_date">Datum entfernen</string>
+    <string name="due_today">Heute fällig</string>
+    <string name="due_tomorrow">Morgen fällig</string>
+    <string name="notice_add">An Abgaben erinnern</string>
+    <string name="notice_title">An Abgaben erinnern</string>
+    <string name="notice_off">Nicht erinnern</string>
+    <string name="notice_same_day">Am selben Tag</string>
+    <string name="notice_day_before">1 Tag vorher</string>
+    <string name="notice_days_before">%1$d Tage vorher</string>
+    <string name="notice_week_before">1 Woche vorher</string>
+    <string name="notice_time">Uhrzeit: %1$s</string>
+
+    <!-- Diary -->
+    <string name="diary_hint">Was ist heute passiert?</string>
+    <string name="diary_hint_past">Was ist an dem Tag passiert?</string>
+    <string name="diary_previous">Vorheriger Tag</string>
+    <string name="diary_next">Nächster Tag</string>
+    <string name="diary_calendar">Kalender</string>
+    <string name="diary_previous_month">Vorheriger Monat</string>
+    <string name="diary_next_month">Nächster Monat</string>
+    <string name="diary_today">Zu heute</string>
+    <string name="diary_last_entry">Letzter Eintrag: %1$s</string>
+
+    <!-- Shopping list -->
+    <string name="shopping_add_hint">Produkt hinzufügen</string>
+    <string name="shopping_add">Hinzufügen</string>
+    <string name="shopping_done">Gekauft (%1$d)</string>
+    <string name="shopping_clear_done">Gekaufte entfernen</string>
+    <string name="shopping_mark">Als gekauft markieren</string>
+    <string name="shopping_unmark">Markierung aufheben</string>
+    <string name="shopping_remove">Produkt entfernen</string>
+
+    <!-- Passwords -->
+    <string name="unlock_title">Geschützte Notiz</string>
+    <string name="unlock_body">Bestätige PIN, Muster oder Passwort deines Handys, um sie zu sehen.</string>
+    <string name="unlock_warning">Wenn du die Displaysperre entfernst oder die App deinstallierst, lässt sich diese Notiz nur mit einer Sicherung wiederherstellen, die sie enthält.</string>
+    <string name="unlock">Entsperren</string>
+    <string name="unlock_prompt_title">Geschützte Notiz öffnen</string>
+    <string name="unlock_failed">Die Notiz konnte nicht geöffnet werden. Versuche es noch einmal.</string>
+    <string name="no_screen_lock_title">Displaysperre fehlt</string>
+    <string name="no_screen_lock_body">Für geschützte Notizen braucht dein Handy eine PIN, ein Muster oder ein Passwort.</string>
+    <string name="open_settings">Einstellungen öffnen</string>
+    <string name="key_lost_title">Nicht wiederherstellbar</string>
+    <string name="key_lost_body">Der Schlüssel dieser Notiz existiert nicht mehr. Android löscht ihn, wenn die Displaysperre entfernt wird. Wenn du eine Sicherung mit dieser Notiz hast, lösche die Notiz und stelle sie in den Einstellungen wieder her.</string>
+    <string name="lock_now">Jetzt sperren</string>
+    <string name="passwords_empty">Füge dein erstes Passwort hinzu.</string>
+    <string name="password_add">Passwort hinzufügen</string>
+    <string name="password_service">Website oder App</string>
+    <string name="password_user">Benutzername oder E-Mail</string>
+    <string name="password_password">Passwort</string>
+    <string name="password_note">Notiz (optional)</string>
+    <string name="password_show">Passwort anzeigen</string>
+    <string name="password_hide">Passwort verbergen</string>
+    <string name="password_copy">Passwort kopieren</string>
+    <string name="user_copy">Benutzernamen kopieren</string>
+    <string name="generator_open">Passwort generieren</string>
+    <string name="generator_title">Zufälliges Passwort</string>
+    <string name="generator_another">Neues generieren</string>
+    <string name="generator_length">%1$d Zeichen</string>
+    <string name="generator_shorter">Ein Zeichen weniger</string>
+    <string name="generator_longer">Ein Zeichen mehr</string>
+    <string name="generator_uppercase">Großbuchstaben</string>
+    <string name="generator_digits">Zahlen</string>
+    <string name="generator_symbols">Symbole</string>
+    <string name="generator_similar">Ähnliche vermeiden (0 und O, 1 und l)</string>
+    <string name="generator_use">Verwenden</string>
+    <string name="generator_replace">Ersetzen</string>
+    <string name="generator_replace_question">Passwort ersetzen?</string>
+    <string name="generator_replace_body">Das hier gespeicherte Passwort geht verloren. Wenn du es noch benutzt, ändere es auch auf der Website oder in der App. Vielleicht wird dort das alte verlangt, also kopiere es vorher.</string>
+    <string name="password_remove">Dieses Passwort entfernen</string>
+    <string name="password_remove_question">Dieses Passwort entfernen?</string>
+    <string name="password_copied">Kopiert. Wird nach etwa einer Minute aus der Zwischenablage gelöscht.</string>
+    <string name="user_copied">Benutzername kopiert.</string>
+    <string name="cannot_undo">Das lässt sich nicht rückgängig machen.</string>
+
+    <!-- About -->
+    <string name="settings_about">Info</string>
+    <string name="settings_about_body">Keine Werbung, keine Konten, kein Internet: Deine Notizen verlassen das Telefon nicht.</string>
+</resources>
